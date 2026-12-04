@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Yehor Ladur, estudiante de Ingeniería Informática en Alicante. AlwaysDO es un gestor de tareas en Go y CAD UI es un panel en Python con búsqueda SQLite FTS5." data-en-content="Yehor Ladur, Computer Engineering student in Alicante. Explore AlwaysDO, a Go task manager, and CAD UI, a Python dashboard with SQLite FTS5 search.">
+  <meta name="theme-color" content="#191724">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Yehor Ladur · Desarrollo backend" data-en-content="Yehor Ladur · Backend Development">
+  <meta property="og:description" content="Proyectos en Go y Python de Yehor Ladur, entre ellos AlwaysDO y CAD UI. Busco prácticas o un puesto júnior de desarrollo backend en Alicante." data-en-content="Go and Python projects by Yehor Ladur, including AlwaysDO and CAD UI. Open to backend internships and junior roles in Alicante.">
+  <title data-en="Yehor Ladur · Backend Development">Yehor Ladur · Desarrollo backend</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./language.js" defer></script>
+  <script src="./background.js" defer></script>
+</head>
+<body>
+  <div class="backdrop" aria-hidden="true">
+    <pre id="ascii-art" class="ascii-art"></pre>
+  </div>
+
+  <a class="skip-link" href="#main" data-en="Skip to content">Saltar al contenido</a>
+
+  <main class="container" id="main">
+    <section class="hero" aria-labelledby="name">
+      <div class="hero-meta">
+        <p class="meta">Backend <span aria-hidden="true">/</span> <span data-en="Go &amp; Python">Go y Python</span></p>
+        <nav class="language-switch" aria-label="Idioma" data-en-label="Language">
+          <a href="?lang=es" lang="es" hreflang="es" aria-label="Español" aria-current="page">ES</a>
+          <span aria-hidden="true">/</span>
+          <a href="?lang=en" lang="en" hreflang="en" aria-label="English">EN</a>
+        </nav>
+      </div>
+      <h1 id="name">Yehor <span>Ladur</span></h1>
+      <section class="about" id="about" aria-labelledby="about-title">
+        <h2 id="about-title" data-en="About">Sobre mí</h2>
+        <p data-en="Hi, I’m Yehor 👋">Hola, soy Yehor 👋</p>
+        <p data-en="I’m a Computer Engineering student at the University of Alicante with a background in cybersecurity and a focus on backend development.">Estudio Ingeniería Informática en la Universidad de Alicante. Tengo formación en ciberseguridad y me estoy centrando en el desarrollo backend.</p>
+        <p data-en="I learn best by building tools that solve real problems. One example is AlwaysDO, a command-line task manager I developed in Go. I’ve also explored using AI to automate repetitive workflows, which has deepened my interest in how clients and servers communicate.">Aprendo mejor cuando creo herramientas que resuelven problemas reales. Un ejemplo es AlwaysDO, un gestor de tareas para la terminal que desarrollé en Go. También he explorado cómo usar la IA para automatizar tareas repetitivas. Ese trabajo me ha llevado a interesarme más por cómo se comunican los clientes y los servidores.</p>
+        <p data-en="I’m open to junior developer roles where I can contribute to a team and learn from experienced engineers.">Busco un puesto júnior developer donde pueda aportar al equipo y seguir creciendo como desarrollador.</p>
+        <ul class="education" aria-label="Formación" data-en-label="Education">
+          <li>
+            <span data-en="Computer Engineering">Ingeniería Informática</span>
+            <span class="education-detail" data-en="· University of Alicante, 2024–2028 (expected)">· Universidad de Alicante, 2024-2028 (graduación prevista)</span>
+          </li>
+          <li>
+            <span data-en="Cybersecurity">Ciberseguridad</span>
+            <span class="education-detail">· <span lang="en" data-en="State University of Trade and Economics">State University of Trade and Economics, Kyiv</span><span data-en=", 2021–2025">, 2021-2025</span></span>
+          </li>
+        </ul>
+      </section>
+      <p class="availability" data-only="en" hidden><strong>Open to backend internships and junior developer roles</strong> <span>· Alicante, Spain</span></p>
+      <ul class="contact-links" id="contact" aria-label="Enlaces de contacto" data-en-label="Contact links">
+        <li><a href="https://www.linkedin.com/in/yehor-ladur-b02025401/">LinkedIn</a></li>
+        <li><a href="https://github.com/Joshimore">GitHub</a></li>
+      </ul>
+      <p class="tech-stack"><strong>Stack</strong> Go · Python · C · C++ · JavaScript · SQL · FastAPI · SQLite (FTS5) · Cobra · Linux · Bash · Git / GitHub</p>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title" data-en="Selected projects">Proyectos destacados</h2>
+      <ul class="project-list">
+        <li class="project">
+          <h3><a href="https://github.com/Joshimore/AlwaysDO_app">AlwaysDO</a></h3>
+          <p class="project-type">Go / Cobra</p>
+          <p class="project-description" data-en="I built a terminal task manager that stores tasks in JSON. It lets you filter tasks by category or status and mark them complete.">Creé un gestor de tareas para la terminal que guarda los datos en JSON. Permite filtrar tareas por categoría o estado y marcarlas como completadas.</p>
+          <figure class="project-evidence">
+            <figcaption data-en="The new task appears in the list as pending.">La tarea recién añadida aparece en la lista como pendiente.</figcaption>
+            <pre tabindex="0" aria-label="Ejemplo de uso de AlwaysDO en la terminal" data-en-label="AlwaysDO terminal example"><code lang="en"><span>$ ./alwaysdo add "Buy 27 eggs"</span>
+New task successfully added: Buy 27 eggs
+
+<span>$ ./alwaysdo list</span>
+Total tasks: 1
+ID  Category  Task         Status   CreatedAt   CompletedAt
+1   general   Buy 27 eggs  Pending  04.12.2026  -</code></pre>
+          </figure>
+        </li>
+        <li class="project">
+          <h3><a href="https://github.com/Joshimore/cad-ui">CAD UI <span class="project-name-detail" lang="en">· Command &amp; Agent Dashboard</span></a></h3>
+          <p class="project-type">Python / SQLite FTS5</p>
+          <p class="project-description" data-en="I designed and built a Python dashboard for finding internal documentation and tracking project deadlines. It uses SQLite FTS5 to search the full text of Markdown files.">Diseñé y desarrollé un panel en Python para encontrar documentación interna y consultar plazos de proyectos. La búsqueda de texto completo usa SQLite FTS5 sobre archivos Markdown.</p>
+          <figure class="project-evidence">
+            <a class="screenshot-link" href="./cad-ui-home-en.jpg" aria-label="Abrir la captura del panel principal de CAD UI a tamaño completo" data-en-label="Open the full-size CAD UI dashboard screenshot">
+              <img src="./cad-ui-home-en.jpg" width="1280" height="632" alt="Panel principal de CAD UI en inglés con un resumen de proyectos, tareas y actividad del espacio de trabajo." data-en-alt="English CAD UI dashboard with a summary of projects, tasks, and workspace activity." loading="lazy" decoding="async">
+            </a>
+            <figcaption data-en="Dashboard with sample project and task data.">Panel principal con datos de ejemplo de proyectos y tareas.</figcaption>
+          </figure>
+          <figure class="project-evidence">
+            <a class="screenshot-link" href="./cad-ui-search-en.jpg" aria-label="Abrir la captura de CAD UI a tamaño completo" data-en-label="Open the full-size CAD UI screenshot">
+              <img src="./cad-ui-search-en.jpg" width="1280" height="432" alt="Interfaz de CAD UI en inglés con dos resultados de búsqueda resaltados en documentos Markdown." data-en-alt="English CAD UI showing two Markdown search results with highlighted matches for inventory." loading="lazy" decoding="async">
+              <span data-only="en" hidden>View full-size screenshot</span>
+            </a>
+            <figcaption data-only="en" hidden>Searching for <code>inventory</code> finds two sample documents and highlights the matches.</figcaption>
+          </figure>
+        </li>
+        <li class="project">
+          <h3><a href="https://github.com/Joshimore/client-server-app" lang="en" data-en="Client–Server App">Client-Server App</a></h3>
+          <p class="project-type" data-en="C / Networking">C / Redes</p>
+          <p class="project-description" data-en="University networking project in C. The server sends an HTML file over TCP, and the client saves it to disk.">Proyecto universitario de redes en C. El servidor envía un archivo HTML por TCP y el cliente lo guarda en disco.</p>
+        </li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
+
+
+
+
+
